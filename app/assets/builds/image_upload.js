@@ -1,0 +1,12 @@
+// app/javascript/image_upload.js
+document.addEventListener("DOMContentLoaded", function() {
+  const imageUpload = document.querySelector("#micropost_image");
+  imageUpload.addEventListener("change", function() {
+    const size_in_megabytes = this.files[0].size / 1024 / 1024;
+    if (size_in_megabytes > 5) {
+      alert("Maximum file size is 5MB. Please choose a smaller file.");
+      this.value = "";
+    }
+  });
+});
+//# sourceMappingURL=/assets/image_upload.js.map

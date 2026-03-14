@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../javascript/image_upload.js"],
+  "sourcesContent": ["// Prevent uploading of big images.\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  const imageUpload = document.querySelector(\"#micropost_image\");\n  imageUpload.addEventListener(\"change\", function () {\n    const size_in_megabytes = this.files[0].size / 1024 / 1024;\n    if (size_in_megabytes > 5) {\n      alert(\"Maximum file size is 5MB. Please choose a smaller file.\");\n      this.value = \"\";\n    }\n  });\n});\n"],
+  "mappings": ";AACA,SAAS,iBAAiB,oBAAoB,WAAY;AACxD,QAAM,cAAc,SAAS,cAAc,kBAAkB;AAC7D,cAAY,iBAAiB,UAAU,WAAY;AACjD,UAAM,oBAAoB,KAAK,MAAM,CAAC,EAAE,OAAO,OAAO;AACtD,QAAI,oBAAoB,GAAG;AACzB,YAAM,yDAAyD;AAC/D,WAAK,QAAQ;AAAA,IACf;AAAA,EACF,CAAC;AACH,CAAC;",
+  "names": []
+}
